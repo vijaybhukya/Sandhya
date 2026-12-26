@@ -5,7 +5,13 @@
 nav{display:flex;gap:23px;flex-wrap:wrap}nav a{font-size:11px;text-decoration:none;color:var(--muted);letter-spacing:.04em}nav a:hover,nav a.active{color:var(--ink)}nav a.active{border-bottom:1px solid var(--accent);padding-bottom:5px}.menu-toggle{display:none;background:none;border:0;font-size:20px;color:var(--ink)}
 .page-wrap{max-width:900px;margin:0 auto;padding:82px 34px 70px}.hero{text-align:center;max-width:780px;padding-top:90px}.eyebrow{text-transform:uppercase;letter-spacing:.19em;font-size:10px;color:var(--accent);font-weight:600}
 h1{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(42px,7vw,72px);line-height:1.12;letter-spacing:-.035em;margin:22px 0}h1 em{font-weight:500;color:var(--accent)}.intro{max-width:540px;margin:0 auto 36px;color:var(--muted);font-size:15px}
-.hero-photo{position:relative;width:min(100%,520px);margin:42px auto 0}.hero-photo img{width:100%;height:490px;object-fit:cover;display:block}.photo-note{display:inline-block;background:var(--paper);padding:8px 16px;position:relative;margin-top:-18px;font-family:'Playfair Display',serif;font-style:italic;color:var(--muted)}
+.hero-photo{position:relative;width:min(100%,520px);margin:42px auto 0}.hero-photo img{
+    width:100%;
+    height:490px;
+    object-fit:cover;
+    object-position:center 15%;
+    display:block;
+}.photo-note{display:inline-block;background:var(--paper);padding:8px 16px;position:relative;margin-top:-18px;font-family:'Playfair Display',serif;font-style:italic;color:var(--muted)}
 .next-link{display:inline-flex;gap:18px;align-items:center;margin-top:44px;text-decoration:none;color:var(--ink);font-size:12px;letter-spacing:.06em;border-bottom:1px solid #b9aa9a;padding-bottom:7px}.next-link span{font-size:18px;color:var(--accent)}
 .chapter{text-align:center}.chapter .intro{margin-bottom:50px}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;text-align:left}.photo-grid img,.memory-layout img{width:100%;height:420px;object-fit:cover;display:block}figure{margin:0}figcaption{font-size:11px;color:var(--muted);padding-top:10px}.quote-card{padding:42px 32px;background:#efede6;min-height:260px;display:flex;flex-direction:column;justify-content:center}.quote-card>span{font-family:'Playfair Display',serif;font-size:56px;color:var(--accent);line-height:.7}.quote-card blockquote{font-family:'Playfair Display',serif;font-size:25px;line-height:1.35;margin:12px 0}.quote-card small,.soft-quote small{color:var(--muted);font-size:11px}
 .dog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.dog-grid img{width:100%;height:300px;object-fit:cover}.soft-quote{max-width:620px;margin:44px auto 0;padding:26px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.soft-quote p{font-family:'Playfair Display',serif;font-size:24px;line-height:1.4;margin:0 0 10px}
