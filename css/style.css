@@ -24,7 +24,10 @@ footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:#99
 .photo-grid figure:first-child img {
     object-position: center top;
 }
-/* Fix cropping for sandhya-3 */
 .memory-large img {
-    object-position: center 0%;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    object-position: center top;
 }
