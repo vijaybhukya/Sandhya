@@ -13,3 +13,8 @@ h1{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(42px,7vw
 .finale{text-align:center;max-width:760px}.final-photo{width:min(100%,430px);margin:35px auto}.final-photo img{width:100%;height:480px;object-fit:cover}.final-message{max-width:560px;margin:0 auto;color:var(--muted);font-size:16px}.signoff{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;margin-top:25px}
 footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:#99958b;font-size:10px;letter-spacing:.08em}
 @media(max-width:700px){.site-header{padding:18px 20px;align-items:flex-start;flex-wrap:wrap}.menu-toggle{display:block;margin-left:auto}nav{display:none;width:100%;flex-direction:column;gap:12px;padding:12px 0 4px}nav.open{display:flex}nav a{font-size:12px}.page-wrap{padding:58px 22px 54px}.hero{padding-top:64px}.hero-photo img{height:390px}h1{font-size:clamp(40px,12vw,58px)}.photo-grid,.memory-layout{grid-template-columns:1fr}.photo-grid img,.memory-layout img,.memory-layout figure:last-child img{height:360px}.dog-grid{grid-template-columns:1fr 1fr;gap:10px}.dog-grid img{height:220px}.dog-grid img:last-child{grid-column:1/-1;height:250px}.quote-card{min-height:220px}.final-photo img{height:420px}}
+/* Keep faces visible in photos 1 and 3 */
+.hero-photo img,
+.photo-grid figure:first-child img {
+    object-position: center top;
+}
