@@ -26,5 +26,5 @@ footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:#99
 }
 /* Fix cropping for sandhya-3 */
 .memory-large img {
-    object-position: center 15%;
+    object-position: center 0%;
 }
